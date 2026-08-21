@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" role="img" aria-label="NAVSAL Studio">
+<rect width="240" height="190" rx="20" fill="#F5F2E9"/>
+<g fill="#0A0E0D" font-family="Arial Black,Arial,sans-serif" font-weight="900" letter-spacing="-7">
+  <text x="28" y="75" font-size="70">NAV</text>
+  <text x="28" y="135" font-size="70">SAL</text>
+</g>
+<text x="34" y="166" fill="#C9FF26" font-family="Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="9">STUDIO</text>
+</svg>
